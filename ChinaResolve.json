@@ -1,0 +1,32 @@
+{
+  "comment": "大陆 CDN 解析配置。ResolveChinaIPs.sh 读取本文件：把 ECS（EDNS Client Subnet）伪造成大陆骨干网子网，先直连权威 DNS、再向「支持 ECS 且愿意转发」的境外递归 DNS 查询，得到中国大陆 CDN 节点。字段说明见 ResolveChinaIPs.sh 头部注释。",
+  "enabled": true,
+  "ecs_subnets": [
+    "202.96.128.0/24",
+    "210.22.70.0/24",
+    "211.136.17.0/24"
+  ],
+  "ecs_subnet_hint": "伪造的客户端子网，按顺序尝试，首个出结果的子网即采用。默认值分别对应广东电信(202.96.128.86)、上海联通(210.22.70.3)、北京移动(211.136.17.107) 的接入网段，可按自己所在运营商/省份调整顺序。",
+  "bootstrap_resolvers": [
+    "8.8.8.8",
+    "1.1.1.1"
+  ],
+  "bootstrap_hint": "系统解析器查不到 NS / NS 地址时的兜底。NS 与地理位置无关，不需要 ECS，用境外解析器最稳。",
+  "ecs_forwarders": [
+    "8.8.8.8",
+    "8.8.4.4",
+    "94.140.14.14",
+    "94.140.15.15"
+  ],
+  "ecs_forwarders_hint": "支持 ECS 且愿意把 ECS 转发给权威的递归 DNS，实测按子网返回不同大陆节点：Google 8.8.8.8 / 8.8.4.4、AdGuard 94.140.14.14 / 94.140.15.15。刻意不用境内 DNS（223.5.5.5 / 119.29.29.29 / 180.76.76.76）：Actions 在北美，向境内 DNS 查询容易超时或被污染。1.1.1.1、9.9.9.9、NextDNS、ControlD、HE 实测丢弃 ECS，不要加进来。",
+  "use_authoritative": true,
+  "use_authoritative_hint": "是否直接向域名权威 NS 发起带 ECS 的查询。推荐开启：结果最新、不受递归缓存影响，且权威直连是最主要的取数路径。",
+  "query_timeout": 1,
+  "query_timeout_hint": "单次 dig 超时（秒），对应 dig 的 +time。境外到大陆权威的 RTT 通常 200~300ms，1s 足够；调大只会拉长超时域名的耗时。",
+  "concurrency": 12,
+  "concurrency_hint": "常驻 worker 数（域名切成同样多的连续分片）。进程数恒等于该值，不随域名数量增长；每个 worker 同时只跑一条 dig。4 核 runner 上 12 足够，调大只会增加进程切换开销。",
+  "max_ns_per_domain": 2,
+  "max_subnet_tries": 2,
+  "max_cname_hops": 5,
+  "max_subnet_tries_hint": "单个域名最多尝试几个 ECS 子网。确认无记录（rc=1）会立即放弃该族；只有超时这类不确定失败才会换子网重试，因此上限设小即可。"
+}

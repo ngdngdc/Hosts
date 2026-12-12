@@ -40,10 +40,11 @@
 #                          显式置为空字符串可强制直连。GitHub Actions 官方 runner
 #                          直连通常没问题，自托管 runner 或网络受限环境可临时设此项。
 #   REMOTE_SOURCES_CONFIG  指定源配置文件（等价于第二个命令行参数）
+#   FETCH_JOBS             并发抓取的源数量，默认 8（源数量少时即全部并行）
 #
-# 下载策略：候选地址按「每个 url 的镜像版 → 原始版」依次尝试；
-#           下载成功但内容中没有合法域名同样视为失败并继续尝试下一个候选。
-#           全部源都失败时终止且不会覆盖已有输出文件。
+# 并发说明：各源互相独立，全部并行抓取，每个源只写自己的 <序号>.hosts / <序号>.json /
+#           日志与状态文件，最后按序号顺序汇总，因此并发不会打乱分组顺序，也不会
+#           让日志互相串行。全部源失败时终止且不覆盖已有输出文件。
 #
 set -euo pipefail
 
@@ -70,6 +71,9 @@ done
 if (( ${#missing[@]} > 0 )); then
   die "缺少依赖: ${missing[*]}"
 fi
+
+FETCH_JOBS="${FETCH_JOBS:-8}"
+[[ "$FETCH_JOBS" =~ ^[1-9][0-9]*$ ]] || FETCH_JOBS=8
 
 # ---------------------------------------------------------------- 校验源配置
 # 所有 jq 读文件统一走标准输入重定向：文件名由 shell 解析，避免 Git Bash + MSYS2
@@ -115,15 +119,16 @@ if [[ -n "$PROXY" ]]; then
 fi
 
 SOURCE_COUNT=$(jq '.sources | length' < "$CONFIG_FILE")
-echo "已载入源配置: $CONFIG_FILE ($SOURCE_COUNT 个源)" >&2
+echo "已载入源配置: $CONFIG_FILE ($SOURCE_COUNT 个源, 并发 $FETCH_JOBS)" >&2
 
 TMP_DIR=$(mktemp -d)
 trap 'rm -rf -- "$TMP_DIR" 2>/dev/null || true' EXIT
 HOSTS_DIR="$TMP_DIR/hosts"
 GROUP_DIR="$TMP_DIR/groups"
-mkdir -p "$HOSTS_DIR" "$GROUP_DIR"
+LOG_DIR="$TMP_DIR/logs"
+STATUS_DIR="$TMP_DIR/status"
+mkdir -p "$HOSTS_DIR" "$GROUP_DIR" "$LOG_DIR" "$STATUS_DIR"
 
-# ---------------------------------------------------------------- 下载远程 hosts
 # curl 通用选项：--retry-all-errors 需 curl 7.71+，老版本上自动降级为普通重试
 CURL_OPTS=(-fsSL --retry 3 --retry-delay 2 --max-time 30)
 if curl --help all 2>/dev/null | grep -q 'retry-all-errors'; then
@@ -151,14 +156,22 @@ extract_domains() {
     | awk '!seen[$0]++' || true
 }
 
-ok_sources=0
-fail_sources=0
+# ---------------------------------------------------------------- 单源抓取
+# $1 = 源序号。产物：
+#   $GROUP_DIR/<序号>.json   该源的分组片段（顺序由文件名决定）
+#   $STATUS_DIR/<序号>       "ok <域名数>" / "fail 0" / "skip 0"
+#   $LOG_DIR/<序号>.log      该源的日志（并发时不串行，汇总时按序打印）
+fetch_source() {
+  local i="$1"
+  local enabled group name dest domains count u
+  local -a urls candidates
 
-for (( i = 0; i < SOURCE_COUNT; i++ )); do
   enabled="$(jq -r --argjson i "$i" '(.sources[$i].enabled != false)' < "$CONFIG_FILE")"
   if [[ "$enabled" != "true" ]]; then
-    echo "⊘ 跳过未启用源 #$((i + 1)): $(jq -r --argjson i "$i" '.sources[$i].group' < "$CONFIG_FILE")" >&2
-    continue
+    echo "⊘ 跳过未启用源 #$((i + 1)): $(jq -r --argjson i "$i" '.sources[$i].group' < "$CONFIG_FILE")" \
+      > "$LOG_DIR/$i.log"
+    echo "skip 0" > "$STATUS_DIR/$i"
+    return 0
   fi
 
   group="$(jq -r --argjson i "$i" '.sources[$i].group' < "$CONFIG_FILE")"
@@ -173,11 +186,11 @@ for (( i = 0; i < SOURCE_COUNT; i++ )); do
 
   # 每个地址先试镜像、再试直连；地址之间保持配置中的先后顺序
   candidates=()
-  for url in "${urls[@]}"; do
+  for u in "${urls[@]}"; do
     if [[ -n "$PROXY" ]]; then
-      candidates+=("${PROXY%/}/${url}")
+      candidates+=("${PROXY%/}/${u}")
     fi
-    candidates+=("$url")
+    candidates+=("$u")
   done
 
   dest="$HOSTS_DIR/$i.hosts"
@@ -187,28 +200,57 @@ for (( i = 0; i < SOURCE_COUNT; i++ )); do
     if curl "${CURL_OPTS[@]}" "$u" -o "$dest" 2>/dev/null && [[ -s "$dest" ]]; then
       domains="$(extract_domains "$dest")"
       if [[ -n "$domains" ]]; then
-        echo "✓ 已下载 $name: $u" >&2
+        echo "✓ 已下载 $name: $u" > "$LOG_DIR/$i.log"
         break
       fi
-      echo "警告: $name 的内容中未提取到合法域名，尝试下一个地址: $u" >&2
+      echo "警告: $name 的内容中未提取到合法域名，尝试下一个地址: $u" >> "$LOG_DIR/$i.log"
     fi
     domains=""
   done
 
   count=$(printf '%s' "$domains" | grep -c . || true)
   if [[ -n "$domains" ]]; then
-    ok_sources=$((ok_sources + 1))
+    echo "ok $count" > "$STATUS_DIR/$i"
   else
-    fail_sources=$((fail_sources + 1))
-    echo "警告: 无法获取 $group 的有效域名，该分组将为空" >&2
+    echo "fail 0" > "$STATUS_DIR/$i"
+    echo "警告: 无法获取 $group 的有效域名，该分组将为空" >> "$LOG_DIR/$i.log"
   fi
-  echo "  $group: $count 个域名" >&2
+  echo "  $group: $count 个域名" >> "$LOG_DIR/$i.log"
 
   # 每个源单独产出一个 JSON 片段，文件名带序号保证合并顺序 = 配置顺序
   jq -n --arg g "$group" --arg d "$domains" '
     def to_array: split("\n") | map(select(length > 0));
     { ($g): ($d | to_array) }
   ' > "$GROUP_DIR/$(printf '%04d' "$i").json"
+}
+
+# 并发抓取：始终保留 FETCH_JOBS 个在跑，等待最老的一个即可回收名额
+running=0
+pids=()
+for (( i = 0; i < SOURCE_COUNT; i++ )); do
+  fetch_source "$i" &
+  pids+=($!)
+  running=$((running + 1))
+  if (( running >= FETCH_JOBS )); then
+    wait "${pids[0]}" 2>/dev/null || true
+    pids=("${pids[@]:1}")
+    running=$((running - 1))
+  fi
+done
+wait 2>/dev/null || true
+
+# ---------------------------------------------------------------- 汇总
+ok_sources=0
+fail_sources=0
+skip_sources=0
+for (( i = 0; i < SOURCE_COUNT; i++ )); do
+  [[ -f "$LOG_DIR/$i.log" ]] && cat "$LOG_DIR/$i.log" >&2
+  status="$(cat "$STATUS_DIR/$i" 2>/dev/null || echo "fail 0")"
+  case "${status%% *}" in
+    ok) ok_sources=$((ok_sources + 1)) ;;
+    skip) skip_sources=$((skip_sources + 1)) ;;
+    *) fail_sources=$((fail_sources + 1)) ;;
+  esac
 done
 
 if (( ok_sources == 0 && fail_sources == 0 )); then
@@ -233,4 +275,4 @@ if ! jq empty < "$OUTPUT_FILE" 2>/dev/null; then
   die "生成的 $OUTPUT_FILE 不是有效 JSON"
 fi
 
-echo "已生成 $OUTPUT_FILE (源成功 $ok_sources / 失败 $fail_sources, 分组 $(jq 'length' < "$OUTPUT_FILE") 个, 域名合计 $(jq '[.[] | length] | add // 0' < "$OUTPUT_FILE") 个)" >&2
+echo "已生成 $OUTPUT_FILE (源成功 $ok_sources / 失败 $fail_sources / 跳过 $skip_sources, 分组 $(jq 'length' < "$OUTPUT_FILE") 个, 域名合计 $(jq '[.[] | length] | add // 0' < "$OUTPUT_FILE") 个)" >&2

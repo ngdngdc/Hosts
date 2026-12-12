@@ -25,7 +25,11 @@ jobs:
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
 
-    # Steps represent a sequence of tasks that will be executed as part of the job
+    # 三个脚本存在先后依赖，顺序不能调换：
+    #   FetchRemoteDomains.sh → 产出 Domains_Remote.json
+    #   BuildHosts.sh         → 产出 hosts_520_Clov（大陆记录在前，国际记录在后）
+    #   BuildConfig.sh        → 读 hosts_520_Clov 取 host 字段，产出 config_ngdngdc.json
+    # 每一步内部都是并发执行（远程源并发下载、域名并发解析），避免 Actions 超时。
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -42,6 +46,8 @@ jobs:
           jq --version
           dig -v | head -1
           curl --version | head -1
+          # dig 需要 9.10+ 才支持 +subnet（ECS），版本过老会导致大陆解析失效
+          dig -h 2>&1 | grep -q 'subnet' && echo "✓ dig 支持 +subnet (ECS)" || echo "✗ dig 不支持 +subnet"
 
       # Run the standalone script to generate hosts from Domains.json
       # 远程源清单在 RemoteSources.json，增删源只需改该文件
@@ -50,25 +56,24 @@ jobs:
           chmod +x FetchRemoteDomains.sh
           ./FetchRemoteDomains.sh Domains_Remote.json RemoteSources.json
 
-      - name: Generate annotated hosts file with both IPv6 and IPv4
+      # 大陆记录（ECS 伪造大陆子网）在前，国际记录在后；查不到的直接跳过
+      # 大陆解析的配置见 ChinaResolve.json（伪造子网 / 支持 ECS 的境外 DNS / 并发度）
+      - name: Generate annotated hosts file (China first, then international)
         run: |
-          chmod +x BuildHosts.sh
+          chmod +x BuildHosts.sh ResolveChinaIPs.sh
           ./BuildHosts.sh Domains.json Domains_Remote.json hosts_520_Clov
 
-      - name: Generate lumine config file
+      # 必须在上一步之后执行：BuildConfig.sh 从 hosts_520_Clov 里按域名取首条记录作 host
+      - name: Generate lumine config file (host from hosts_520_Clov)
         run: |
           chmod +x BuildConfig.sh
-          ./BuildConfig.sh Domains.json Domains_Remote.json config_default.json config_ngdngdc.json
+          ./BuildConfig.sh Domains.json Domains_Remote.json config_default.json config_ngdngdc.json hosts_520_Clov
 
+      # 校验逻辑都在 SelfCheck.sh 里（hosts 结构、host 与首条记录一致、dns_mode 与地址族一致等）
       - name: Self check
         run: |
-          set -euo pipefail
-          jq empty Domains_Remote.json && echo "✓ Domains_Remote.json"
-          jq empty config_ngdngdc.json && echo "✓ config_ngdngdc.json"
-          echo "hosts_520_Clov lines: $(wc -l < hosts_520_Clov)"
-          echo "Remote domains: $(jq '[.[] | length] | add' Domains_Remote.json)"
-          echo "domain_policies: $(jq '.domain_policies | length' config_ngdngdc.json)"
-          test "$(jq '[.[] | length] | add' Domains_Remote.json)" -gt 0
+          chmod +x SelfCheck.sh
+          ./SelfCheck.sh hosts_520_Clov config_ngdngdc.json Domains.json Domains_Remote.json
 
       - name: Commit hosts file to repository
         run: |

@@ -25,6 +25,7 @@
 #
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 LOCAL_DOMAINS_FILE="${1:-Domains.json}"
 REMOTE_DOMAINS_FILE="${2:-Domains_Remote.json}"
 CONFIG_FILE="${3:-config_default.json}"
@@ -48,7 +49,7 @@ if [[ -z "${BASH_VERSINFO:-}" || "${BASH_VERSINFO:-0}" -lt 4 ]]; then
 fi
 
 missing=()
-for bin in jq awk sed mktemp; do
+for bin in jq awk sed; do
   command -v "$bin" >/dev/null 2>&1 || missing+=("$bin")
 done
 if (( ${#missing[@]} > 0 )); then
@@ -56,11 +57,13 @@ if (( ${#missing[@]} > 0 )); then
   exit 1
 fi
 
-TMP_DIR=$(mktemp -d)
-trap 'rm -rf "$TMP_DIR"' EXIT
+# 固定工作目录（不用 mktemp）：本地与 Actions 走同一条路径，出错时中间产物就在手边
+WORK_DIR="$SCRIPT_DIR/.build/config"
+rm -rf "$WORK_DIR"
+mkdir -p "$WORK_DIR"
 
 # ---------------------------------------------------------------- 准备基础配置
-BASE_CONFIG="$TMP_DIR/config_base.json"
+BASE_CONFIG="$WORK_DIR/config_base.json"
 if [[ -f "$CONFIG_FILE" ]]; then
   cp "$CONFIG_FILE" "$BASE_CONFIG"
   echo "✓ 使用本地基础配置: $CONFIG_FILE" >&2
@@ -161,7 +164,7 @@ echo "共提取到 $DOMAIN_COUNT 个唯一域名" >&2
 
 # ---------------------------------------------------------------- 合并策略
 # 每个域名一行 "域名\t地址"，没有地址的写空（IFS=tab 会把连续 tab 折叠，故用占位符 "-"）
-ENTRY_TSV="$TMP_DIR/entries.tsv"
+ENTRY_TSV="$WORK_DIR/entries.tsv"
 : > "$ENTRY_TSV"
 host_hit=0
 host_v6=0
@@ -199,11 +202,11 @@ NEW_ENTRIES=$(jq -Rn '
 # 走临时文件 + --slurpfile 而不是 --argjson：域名上千条时策略 JSON 会有几十 KB，
 # 作为命令行参数会撞上 Windows 的 32767 字符上限（被截断后 jq 报 invalid JSON）。
 # --slurpfile 读的是文件，不受命令行长度限制。
-printf '%s\n' "$NEW_ENTRIES" > "$TMP_DIR/entries.json"
+printf '%s\n' "$NEW_ENTRIES" > "$WORK_DIR/entries.json"
 
 OLD_COUNT=$(jq '.domain_policies | length' "$BASE_CONFIG")
 
-jq --slurpfile new "$TMP_DIR/entries.json" --arg override "$OVERRIDE_EXISTING" '
+jq --slurpfile new "$WORK_DIR/entries.json" --arg override "$OVERRIDE_EXISTING" '
   .domain_policies = (
     reduce ($new[0][]) as $e (.domain_policies;
       if ($override == "1" or (has($e.key) | not))

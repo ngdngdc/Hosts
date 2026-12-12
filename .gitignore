@@ -1,0 +1,2 @@
+# 构建中间产物（BuildHosts.sh / Resolve*.sh 的固定工作目录）
+.build/

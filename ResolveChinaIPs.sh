@@ -44,6 +44,9 @@
 #       最后由主流程按序号合并。因此进程数恒等于并发数（不随域名数量抖动），
 #       并发也不会串行或互相覆盖。峰值进程数 ≈ concurrency + 各自的 dig 子进程。
 #
+# 中间文件：全部放在脚本同级的 .build/cn/ 下（固定路径，本地与 Actions 完全一致），
+#       不使用 mktemp 临时目录；每个域名一个 <序号>.tsv，便于排查。
+#
 # 进程开销（重要）：函数之间一律不用 $(...) 传值，dig 的输出直接重定向到临时文件、
 #       再用 bash 内建 read 解析进数组。命令替换和管道每个都会 fork 一个子 shell，
 #       一次查询多 3~5 个 bash 进程——在 Git Bash 这类 fork 昂贵的环境里会被放大成
@@ -54,6 +57,7 @@
 set -uo pipefail
 
 SELF="${BASH_SOURCE[0]}"
+SCRIPT_DIR="$(cd "$(dirname "$SELF")" && pwd)"
 
 # ---------------------------------------------------------------- 单域名解析
 # 以下函数在 worker 子进程里运行，依赖主流程 export 的 CN_* 环境变量。
@@ -427,7 +431,7 @@ if [[ -z "${BASH_VERSINFO:-}" || "${BASH_VERSINFO:-0}" -lt 4 ]]; then
 fi
 
 missing=()
-for bin in dig jq awk sed tr mktemp; do
+for bin in dig jq awk sed tr; do
   command -v "$bin" >/dev/null 2>&1 || missing+=("$bin")
 done
 if (( ${#missing[@]} > 0 )); then
@@ -478,10 +482,11 @@ if [[ -z "$TOTAL" || "$TOTAL" -eq 0 ]]; then
   exit 0
 fi
 
-TMP_DIR=$(mktemp -d)
-trap 'rm -rf "$TMP_DIR"' EXIT
-CN_OUTDIR="$TMP_DIR/res"
-mkdir -p "$CN_OUTDIR"
+# 固定工作目录（不用 mktemp）：本地与 Actions 走同一条路径，出问题能直接翻看中间文件
+WORK_DIR="${CN_WORK_DIR:-$SCRIPT_DIR/.build/cn}"
+rm -rf "$WORK_DIR"
+mkdir -p "$WORK_DIR/res"
+CN_OUTDIR="$WORK_DIR/res"
 CN_SUBNETS="${SUBNETS[*]}"
 CN_BOOTSTRAP="${BOOTSTRAP[*]:-}"
 CN_FORWARDERS="${FORWARDERS[*]:-}"

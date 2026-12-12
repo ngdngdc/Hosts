@@ -60,7 +60,7 @@ jobs:
       # 大陆解析的配置见 ChinaResolve.json（伪造子网 / 支持 ECS 的境外 DNS / 并发度）
       - name: Generate annotated hosts file (China first, then international)
         run: |
-          chmod +x BuildHosts.sh ResolveChinaIPs.sh
+          chmod +x BuildHosts.sh ResolveIntlIPs.sh ResolveChinaIPs.sh
           ./BuildHosts.sh Domains.json Domains_Remote.json hosts_520_Clov
 
       # 必须在上一步之后执行：BuildConfig.sh 从 hosts_520_Clov 里按域名取首条记录作 host

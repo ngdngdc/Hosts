@@ -48,6 +48,8 @@
 #
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
 die() { echo "错误: $*" >&2; exit 1; }
 
 OUTPUT_FILE="${1:-Domains_Remote.json}"
@@ -65,7 +67,7 @@ if [[ -z "${BASH_VERSINFO:-}" || "${BASH_VERSINFO:-0}" -lt 4 ]]; then
 fi
 
 missing=()
-for bin in jq curl awk sed tr grep mktemp cat; do
+for bin in jq curl awk sed tr grep cat; do
   command -v "$bin" >/dev/null 2>&1 || missing+=("$bin")
 done
 if (( ${#missing[@]} > 0 )); then
@@ -121,12 +123,13 @@ fi
 SOURCE_COUNT=$(jq '.sources | length' < "$CONFIG_FILE")
 echo "已载入源配置: $CONFIG_FILE ($SOURCE_COUNT 个源, 并发 $FETCH_JOBS)" >&2
 
-TMP_DIR=$(mktemp -d)
-trap 'rm -rf -- "$TMP_DIR" 2>/dev/null || true' EXIT
-HOSTS_DIR="$TMP_DIR/hosts"
-GROUP_DIR="$TMP_DIR/groups"
-LOG_DIR="$TMP_DIR/logs"
-STATUS_DIR="$TMP_DIR/status"
+# 固定工作目录（不用 mktemp）：本地与 Actions 走同一条路径，下载失败时能直接翻看
+WORK_DIR="$SCRIPT_DIR/.build/remote"
+rm -rf "$WORK_DIR"
+HOSTS_DIR="$WORK_DIR/hosts"
+GROUP_DIR="$WORK_DIR/groups"
+LOG_DIR="$WORK_DIR/logs"
+STATUS_DIR="$WORK_DIR/status"
 mkdir -p "$HOSTS_DIR" "$GROUP_DIR" "$LOG_DIR" "$STATUS_DIR"
 
 # curl 通用选项：--retry-all-errors 需 curl 7.71+，老版本上自动降级为普通重试

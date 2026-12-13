@@ -258,6 +258,9 @@
         "pkgs.alpinelinux.org",
         "gitlab.alpinelinux.org",
         "www.alpinelinux.org"
+    ],
+    "Group18_Doureview": [
+        "www.doureview.com",
+        "doureview.com"
     ]
-
 }

@@ -269,5 +269,21 @@
     "Group20_Alipay": [
         "open-sea.alipayplus.com",
         "alipayplus.com"
+    ],
+    "Group21_Cline": [
+        "app.cline.bot",
+        "api.cline.bot",
+        "authkit.cline.bot",
+        "assets.int.cline.bot",
+        "data.cline.bot",
+        "docs.cline.bot",
+        "cline.bot",
+        "api.workos.com",
+        "auth.workos.com",
+        "forwarder.workos.com",
+        "workos.com",
+        "workos.imgix.net",
+        "leaves.mintlify.com",
+        "mintcdn.com"
     ]
 }

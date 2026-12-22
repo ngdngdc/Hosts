@@ -660,37 +660,37 @@
     "login.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:489"
+      "host": "2606:4700::6812:589"
     },
     "ssl.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:3ad"
+      "host": "2606:4700::6812:2ad"
     },
     "www.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:2ad"
+      "host": "2606:4700::6812:3ad"
     },
     "www.nijiyome.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "18.67.51.86"
+      "host": "13.225.117.45"
     },
     "www.nijiyome.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.85.128.21"
+      "host": "54.230.62.27"
     },
     "download.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "13.225.117.114"
+      "host": "13.225.117.118"
     },
     "ci-en.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.26.144"
+      "host": "104.18.27.144"
     },
     "play.dlsite.com": {
       "mode": "tls-rf",
@@ -715,12 +715,12 @@
     "media.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.168.167.96"
+      "host": "3.168.167.129"
     },
     "ch.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "13.225.117.44"
+      "host": "13.225.117.52"
     },
     "chobit.cc": {
       "mode": "tls-rf",
@@ -740,7 +740,7 @@
     "trial.dlsite.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "18.67.51.111"
+      "host": "3.170.221.91"
     },
     "media.ci-en.jp": {
       "mode": "tls-rf",
@@ -750,7 +750,7 @@
     "ci-en.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "57.181.223.178"
+      "host": "52.196.111.26"
     },
     "login.vivionid.com": {
       "mode": "tls-rf",
@@ -764,17 +764,17 @@
     "img.comipo.app": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:592"
+      "host": "2606:4700::6812:492"
     },
     "media.vivion-bcs.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:276a:6000:2:b413:8300:93a1"
+      "host": "2600:9000:2001:5000:2:b413:8300:93a1"
     },
     "vivion-bcs.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:21e0:e800:0:6287:2d80:93a1"
+      "host": "2600:9000:21e0:7400:0:6287:2d80:93a1"
     },
     "www.comipo.app": {
       "mode": "tls-rf",
@@ -784,32 +784,32 @@
     "comipo.app": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "16.76.98.211"
+      "host": "54.250.98.218"
     },
     "i.ytimg.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2001:4860:4823:600::"
+      "host": "2001:4860:4822:600::"
     },
     "img.itch.zone": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::ac43:4429"
+      "host": "2606:4700:20::681a:f46"
     },
     "itch.io": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::681a:8c6"
+      "host": "2606:4700:20::ac43:4563"
     },
     "static.itch.io": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::681a:8c6"
+      "host": "2606:4700:20::ac43:4563"
     },
     "broth.itch.zone": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::681a:f46"
+      "host": "2606:4700:20::ac43:4429"
     },
     "itch.zone": {
       "mode": "tls-rf",
@@ -819,7 +819,7 @@
     "docs.itch.zone": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::ac43:4429"
+      "host": "2606:4700:20::681a:e46"
     },
     "docs.itch.ovh": {
       "mode": "tls-rf",
@@ -847,17 +847,17 @@
     "email.mg.deviantart.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "44.254.248.13"
+      "host": "32.187.17.61"
     },
     "st.deviantart.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.170.221.37"
+      "host": "3.170.221.104"
     },
     "a.deviantart.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.168.167.17"
+      "host": "3.168.167.5"
     },
     "e.deviantart.net": {
       "mode": "tls-rf",
@@ -867,12 +867,12 @@
     "i.deviantart.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.170.221.40"
+      "host": "3.170.221.37"
     },
     "t00.deviantart.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "32.187.17.61"
+      "host": "44.254.248.13"
     },
     "static.parastorage.com": {
       "mode": "tls-rf",
@@ -897,22 +897,22 @@
     "cdn.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.233"
+      "host": "162.159.133.233"
     },
     "discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.133.233"
+      "host": "162.159.135.233"
     },
     "discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.232"
+      "host": "162.159.128.233"
     },
     "discord.gg": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.130.234"
+      "host": "162.159.134.234"
     },
     "discord.app": {
       "mode": "tls-rf",
@@ -922,7 +922,7 @@
     "updates.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.138.232"
+      "host": "162.159.136.232"
     },
     "media.discordapp.net": {
       "mode": "tls-rf",
@@ -937,7 +937,7 @@
     "remote-auth-gateway.discord.gg": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.133.234"
+      "host": "162.159.130.234"
     },
     "stable.dl2.discordapp.net": {
       "mode": "tls-rf",
@@ -956,12 +956,12 @@
     "apps.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.134.233"
+      "host": "162.159.135.233"
     },
     "blog.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.128.233"
+      "host": "162.159.138.232"
     },
     "bugs.discord.com": {
       "mode": "tls-rf",
@@ -974,7 +974,7 @@
     "canary.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.232"
+      "host": "162.159.128.233"
     },
     "canary.discordapp.com": {
       "mode": "tls-rf",
@@ -984,7 +984,7 @@
     "cdn-canary.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.129.233"
+      "host": "162.159.134.233"
     },
     "cdn-ptb.discordapp.com": {
       "mode": "tls-rf",
@@ -994,12 +994,12 @@
     "click.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.128.233"
+      "host": "162.159.137.232"
     },
     "discord-attachments-uploads-prd.storage.googleapis.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1901:4022:1b00::"
+      "host": "2607:f8b0:400a:80d::201b"
     },
     "discordbot.nexusmods.com": {
       "mode": "tls-rf",
@@ -1009,12 +1009,12 @@
     "dl.discordapp.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3112::6812:34ac"
+      "host": "2606:4700:3111::6812:3073"
     },
     "docs.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.136.232"
+      "host": "162.159.128.233"
     },
     "feedback.discord.com": {
       "mode": "tls-rf",
@@ -1024,12 +1024,12 @@
     "gateway-cf.discord.gg": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.130.234"
+      "host": "162.159.133.234"
     },
     "gateway-us-east1-b.discord.gg": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.136.234"
+      "host": "162.159.130.234"
     },
     "gateway-us-east1-c.discord.gg": {
       "mode": "tls-rf",
@@ -1044,12 +1044,12 @@
     "gateway.discord.gg": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.130.234"
+      "host": "162.159.135.234"
     },
     "i18n.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.128.233"
+      "host": "162.159.135.232"
     },
     "i18n.discordapp.com": {
       "mode": "tls-rf",
@@ -1064,27 +1064,27 @@
     "images-ext-2.discordapp.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.134.232"
+      "host": "162.159.128.232"
     },
     "merch.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.233"
+      "host": "162.159.134.233"
     },
     "pax.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.138.232"
+      "host": "162.159.128.233"
     },
     "pax.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.133.233"
+      "host": "162.159.135.233"
     },
     "printer.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.232"
+      "host": "162.159.138.232"
     },
     "printer.discordapp.com": {
       "mode": "tls-rf",
@@ -1094,12 +1094,12 @@
     "ptb.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.137.232"
+      "host": "162.159.128.233"
     },
     "ptb.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.133.233"
+      "host": "162.159.135.233"
     },
     "ptb.dl2.discordapp.net": {
       "mode": "tls-rf",
@@ -1113,42 +1113,42 @@
     "status.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.137.232"
+      "host": "162.159.136.232"
     },
     "status.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.134.233"
+      "host": "162.159.130.233"
     },
     "streamkit.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.136.232"
+      "host": "162.159.135.232"
     },
     "streamkit.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.130.233"
+      "host": "162.159.135.233"
     },
     "support-dev.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "216.198.53.11"
+      "host": "216.198.54.11"
     },
     "support.discord.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.137.232"
+      "host": "162.159.128.233"
     },
     "url7195.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.135.233"
+      "host": "162.159.130.233"
     },
     "url9177.discordapp.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "162.159.129.233"
+      "host": "162.159.135.233"
     },
     "url9624.discordapp.com": {
       "mode": "tls-rf",
@@ -1158,12 +1158,12 @@
     "ajax.googleapis.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2607:f8b0:400e:c0d::5f"
+      "host": "2607:f8b0:400e:c20::5f"
     },
     "gapis.geekzu.org": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3034::ac43:8d18"
+      "host": "2606:4700:3035::6815:46fd"
     },
     "www.recaptcha.google.com": {
       "mode": "tls-rf",
@@ -1187,7 +1187,7 @@
     "google.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2607:f8b0:400e:c0a::65"
+      "host": "2607:f8b0:400e:c0a::71"
     },
     "www.recaptcha.net": {
       "mode": "tls-rf",
@@ -1197,7 +1197,7 @@
     "a5206c616d0f.w.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:dcd"
+      "host": "2606:4700::6812:ccd"
     },
     "accounts.hcaptcha.com": {
       "mode": "tls-rf",
@@ -1212,17 +1212,17 @@
     "assets.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.19.230.21"
+      "host": "104.19.229.21"
     },
     "d3019221e64a.w.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:ccd"
+      "host": "2606:4700::6812:dcd"
     },
     "hcaptcha-assets.ecosec.on.epicgames.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:17a4"
+      "host": "2606:4700::6812:16a4"
     },
     "hcaptcha.com": {
       "mode": "tls-rf",
@@ -1232,7 +1232,7 @@
     "imgs.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.19.230.21"
+      "host": "104.19.229.21"
     },
     "imgs2.hcaptcha.com": {
       "mode": "tls-rf",
@@ -1242,7 +1242,7 @@
     "imgs3.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.19.230.21"
+      "host": "104.19.229.21"
     },
     "js.hcaptcha.com": {
       "mode": "tls-rf",
@@ -1257,7 +1257,7 @@
     "www.hcaptcha.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.19.230.21"
+      "host": "104.19.229.21"
     },
     "challenges.cloudflare.com": {
       "mode": "tls-rf",
@@ -1267,7 +1267,7 @@
     "brunhild.challenges.cloudflare.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:1092"
+      "host": "2606:4700::6812:1192"
     },
     "www.cloudflare.com": {
       "mode": "tls-rf",
@@ -1287,27 +1287,27 @@
     "bs.nakanohito.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "122.220.195.248"
+      "host": "122.220.195.253"
     },
     "nakanohito.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "122.220.195.253"
+      "host": "203.114.55.140"
     },
     "cs.nakanohito.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "203.114.55.135"
+      "host": "35.186.221.74"
     },
     "jaststore.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3108::ac42:2bb5"
+      "host": "2606:4700:3108::ac42:284b"
     },
     "app.jaststore.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3108::ac42:284b"
+      "host": "2606:4700:3108::ac42:2bb5"
     },
     "gelbanana.jaststore.com": {
       "mode": "tls-rf",
@@ -1339,17 +1339,17 @@
     "about.gitlab.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:1c81"
+      "host": "2606:4700::6812:1d81"
     },
     "new-sentry.gitlab.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a06:98c1:3102::6812:28bc"
+      "host": "2a06:98c1:3107::ac40:9344"
     },
     "gitgud.io": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::681a:246"
+      "host": "2606:4700:20::ac43:4513"
     },
     "about.gitgud.io": {
       "mode": "tls-rf",
@@ -1359,7 +1359,7 @@
     "cdn.boxicons.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3033::ac43:c6b2"
+      "host": "2606:4700:3034::6815:3206"
     },
     "accounts.sapphire.moe": {
       "mode": "tls-rf",
@@ -1369,7 +1369,7 @@
     "sapphire.moe": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3030::6815:2001"
+      "host": "2606:4700:3030::6815:1001"
     },
     "beam.sapphire.moe": {
       "mode": "tls-rf",
@@ -1379,17 +1379,17 @@
     "umami.servers.moe": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3030::6815:2001"
+      "host": "2606:4700:3030::6815:1001"
     },
     "u.servers.moe": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3030::6815:1001"
+      "host": "2606:4700:3030::6815:2001"
     },
     "status.sapphire.moe": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3030::6815:1001"
+      "host": "2606:4700:3030::6815:2001"
     },
     "c14.patreon.com": {
       "mode": "tls-rf",
@@ -1399,7 +1399,7 @@
     "c13.patreon.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6810:180e"
+      "host": "2606:4700::6810:190e"
     },
     "c8.patreon.com": {
       "mode": "tls-rf",
@@ -1409,12 +1409,12 @@
     "c5.patreon.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6810:180e"
+      "host": "2606:4700::6810:190e"
     },
     "www.patreon.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6810:190e"
+      "host": "2606:4700::6810:180e"
     },
     "patreon.com": {
       "mode": "tls-rf",
@@ -1424,7 +1424,7 @@
     "c10.patreonusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:456a"
+      "host": "2606:4700::6812:466a"
     },
     "patreonusercontent.com": {
       "mode": "tls-rf",
@@ -1438,12 +1438,12 @@
     "account.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1408:5400:22::b819:7f98"
+      "host": "2600:1405:8400:12::173e:e286"
     },
     "api.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:160::1"
     },
     "assets.mojang.com": {
       "mode": "tls-rf",
@@ -1453,22 +1453,22 @@
     "launcher.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:182::1"
     },
     "launchercontent.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:182::1"
     },
     "launchermeta.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:143::1"
+      "host": "2603:1061:14:141::1"
     },
     "piston-data.mojang.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:182::1"
     },
     "piston-meta.mojang.com": {
       "mode": "tls-rf",
@@ -1493,22 +1493,22 @@
     "help.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.46.28.132"
+      "host": "23.56.109.142"
     },
     "libraries.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:154::1"
+      "host": "2603:1061:14:141::1"
     },
     "minecraft-api.arkoselabs.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:2810:a000:1a:387f:96c0:93a1"
+      "host": "2600:9000:2810:800:1a:387f:96c0:93a1"
     },
     "minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "150.171.109.74"
+      "host": "150.171.109.149"
     },
     "payments.realms.minecraft.net": {
       "mode": "tls-rf",
@@ -1518,12 +1518,12 @@
     "pc.realms.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:143::1"
+      "host": "2603:1061:14:140::1"
     },
     "pocket.realms.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:143::1"
+      "host": "2603:1061:14:182::1"
     },
     "realms.minecraft.net": {
       "mode": "tls-rf",
@@ -1532,22 +1532,22 @@
     "resources.download.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:182::1"
     },
     "session.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:141::1"
+      "host": "2603:1061:14:143::1"
     },
     "textures.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2603:1061:14:143::1"
+      "host": "2603:1061:14:182::1"
     },
     "www.minecraft.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.46.28.135"
+      "host": "23.56.109.141"
     },
     "picaapi.picacomic.com": {
       "mode": "tls-rf",
@@ -1557,12 +1557,12 @@
     "picaapi.go2778.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3034::ac43:9f3b"
+      "host": "2606:4700:3030::6815:2a4b"
     },
     "img.picacomic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:10::6814:2a09"
+      "host": "2606:4700:10::ac42:ad47"
     },
     "s3.picacomic.com": {
       "mode": "tls-rf",
@@ -1572,17 +1572,17 @@
     "storage1.picacomic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:10::6814:2a09"
+      "host": "2606:4700:10::ac42:ad47"
     },
     "storage-b.picacomic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:10::ac42:ad47"
+      "host": "2606:4700:10::6814:2a09"
     },
     "storage.diwodiwo.xyz": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:1c46"
+      "host": "2606:4700::6812:1d46"
     },
     "storage-b.diwodiwo.xyz": {
       "mode": "tls-rf",
@@ -1592,7 +1592,7 @@
     "rup4a04-c02.tos-cn-hongkong.bytepluses.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "101.47.67.102"
+      "host": "101.47.67.107"
     },
     "rup4a04-c01.tos-ap-southeast-1.bytepluses.com": {
       "mode": "tls-rf",
@@ -1602,7 +1602,7 @@
     "cdn-msp3.jmdanjonproxy.vip": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3033::ac43:8b79"
+      "host": "2606:4700:3036::6815:1ae1"
     },
     "www.cdnhjk.net": {
       "mode": "tls-rf",
@@ -1622,17 +1622,17 @@
     "www.cdngwc.club": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3036::ac43:bc22"
+      "host": "2606:4700:3030::6815:5935"
     },
     "www.cdnutc.me": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "45.195.199.46"
+      "host": "45.195.199.41"
     },
     "www.loverslab.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:20::ac43:4792"
+      "host": "2606:4700:20::681a:60"
     },
     "static.loverslab.com": {
       "mode": "tls-rf",
@@ -1642,7 +1642,7 @@
     "go.loverslab.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.192.69.162"
+      "host": "18.181.36.60"
     },
     "www.workbuddy.ai": {
       "mode": "tls-rf",
@@ -1657,7 +1657,7 @@
     "sg.tgalileo.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "43.156.86.196"
+      "host": "43.156.86.223"
     },
     "tgalileo.com": {
       "mode": "tls-rf",
@@ -1672,12 +1672,12 @@
     "codebuddy.ai": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "43.168.20.186"
+      "host": "43.168.22.113"
     },
     "www.nexusmods.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.202"
+      "host": "104.18.42.54"
     },
     "nexusmods.com": {
       "mode": "tls-rf",
@@ -1687,7 +1687,7 @@
     "files.nexus-cdn.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "95.173.216.220"
+      "host": "89.187.185.168"
     },
     "nexus-cdn.com": {
       "mode": "tls-rf",
@@ -1786,7 +1786,7 @@
     "aka.ms": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.195.102.150"
+      "host": "23.62.178.151"
     },
     "open-sea.alipayplus.com": {
       "mode": "tls-rf",
@@ -1801,7 +1801,7 @@
     "app.cline.bot": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "216.150.1.1"
+      "host": "216.150.1.65"
     },
     "api.cline.bot": {
       "mode": "tls-rf",
@@ -1811,7 +1811,7 @@
     "authkit.cline.bot": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:4400::6812:23e9"
+      "host": "2606:4700:440d::ac40:9817"
     },
     "assets.int.cline.bot": {
       "mode": "tls-rf",
@@ -1821,12 +1821,12 @@
     "data.cline.bot": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.95.129.122"
+      "host": "3.88.247.34"
     },
     "docs.cline.bot": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "76.76.21.142"
+      "host": "76.76.21.164"
     },
     "cline.bot": {
       "mode": "tls-rf",
@@ -1846,7 +1846,7 @@
     "forwarder.workos.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:4408::ac40:928c"
+      "host": "2606:4700:4407::6812:2974"
     },
     "workos.com": {
       "mode": "tls-rf",
@@ -1856,7 +1856,7 @@
     "workos.imgix.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::720"
+      "host": "2a04:4e42:66::720"
     },
     "leaves.mintlify.com": {
       "mode": "tls-rf",
@@ -1866,22 +1866,22 @@
     "mintcdn.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700::6812:1e25"
+      "host": "2606:4700::6812:1f25"
     },
     "api.individual.githubcopilot.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.112.21"
+      "host": "140.82.114.21"
     },
     "avatars.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:50c0:8000::154"
+      "host": "2606:50c0:8001::154"
     },
     "avatars0.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.110.133"
     },
     "avatars1.githubusercontent.com": {
       "mode": "tls-rf",
@@ -1891,82 +1891,82 @@
     "avatars2.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.111.133"
     },
     "avatars3.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.109.133"
     },
     "avatars4.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.111.133"
     },
     "avatars5.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.111.133"
     },
     "camo.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.111.133"
     },
     "central.github.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.113.22"
+      "host": "140.82.114.21"
     },
     "cloud.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.109.133"
     },
     "collector.github.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.114.21"
+      "host": "140.82.113.22"
     },
     "desktop.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.110.133"
     },
     "favicons.githubusercontent.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.133"
+      "host": "185.199.111.133"
     },
     "gist.github.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "20.247.166.64"
+      "host": "57.155.223.240"
     },
     "github-cloud.s3.amazonaws.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.217.118.178"
+      "host": "16.15.164.204"
     },
     "github-com.s3.amazonaws.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "16.182.80.90"
+      "host": "54.231.232.202"
     },
     "github-production-release-asset-2e65be.s3.amazonaws.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.217.169.90"
+      "host": "16.15.169.161"
     },
     "github-production-repository-file-5c1aeb.s3.amazonaws.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "16.15.228.61"
+      "host": "16.15.183.108"
     },
     "github-production-user-asset-6210df.s3.amazonaws.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "16.15.253.223"
+      "host": "16.182.26.66"
     },
     "github.blog": {
       "mode": "tls-rf",
@@ -1981,17 +1981,17 @@
     "github.community": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.113.17"
+      "host": "140.82.114.18"
     },
     "github.githubassets.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:50c0:8000::215"
+      "host": "2606:50c0:8001::215"
     },
     "github.global.ssl.fastly.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.248.149.194"
+      "host": "199.232.153.194"
     },
     "github.io": {
       "mode": "tls-rf",
@@ -2006,12 +2006,12 @@
     "githubstatus.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "185.199.108.153"
+      "host": "185.199.109.153"
     },
     "live.github.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.114.25"
+      "host": "140.82.112.26"
     },
     "media.githubusercontent.com": {
       "mode": "tls-rf",
@@ -2041,12 +2041,12 @@
     "vscode.dev": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "150.171.109.72"
+      "host": "150.171.109.151"
     },
     "education.github.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.82.112.21"
+      "host": "140.82.113.22"
     },
     "private-user-images.githubusercontent.com": {
       "mode": "tls-rf",
@@ -2056,57 +2056,57 @@
     "github.dev": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.224.38.193"
+      "host": "20.99.227.183"
     },
     "steamcommunity.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.195.100.229"
+      "host": "184.85.230.119"
     },
     "www.steamcommunity.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.195.100.229"
+      "host": "184.85.230.119"
     },
     "store.steampowered.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.195.102.33"
+      "host": "23.48.187.203"
     },
     "api.steampowered.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.34.59.13"
+      "host": "23.220.75.175"
     },
     "help.steampowered.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "184.25.45.231"
+      "host": "23.48.179.56"
     },
     "store.akamai.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.62.230.146"
+      "host": "23.217.118.6"
     },
     "steamcdn-a.akamaihd.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.199.55.31"
+      "host": "23.62.54.9"
     },
     "cdn.akamai.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.62.230.162"
+      "host": "23.217.118.56"
     },
     "steam-chat.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.195.100.229"
+      "host": "184.85.230.119"
     },
     "community.akamai.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.62.230.169"
+      "host": "23.217.118.15"
     },
     "repo.steampowered.com": {
       "mode": "tls-rf",
@@ -2116,32 +2116,32 @@
     "media.steampowered.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.62.230.162"
+      "host": "23.217.118.25"
     },
     "client-update.akamai.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1408:c400:25::17da:d984"
+      "host": "2600:1417:4400:10::1731:683b"
     },
     "client-update.fastly.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:95::850"
+      "host": "2a04:4e42:66::850"
     },
     "cdn.cloudflare.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1408:5400:22::b819:7f86"
+      "host": "2600:140e:3:20::1702:20aa"
     },
     "cdn.steamstatic.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "140.248.151.52"
+      "host": "199.232.155.52"
     },
     "docker.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2620:12a:8001::4"
+      "host": "2620:12a:8000::4"
     },
     "hub.docker.com": {
       "mode": "tls-rf",
@@ -2151,17 +2151,17 @@
     "docs.docker.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:2810:f800:b:164b:4940:93a1"
+      "host": "2600:9000:2810:a00:b:164b:4940:93a1"
     },
     "login.docker.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:4401::ac40:9287"
+      "host": "2a06:98c1:310d::6812:2979"
     },
     "registry.hub.docker.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1f18:2148:bc01:372:34c:ff1:8bac"
+      "host": "2600:1f18:2148:bc00:f076:2057:2675:372c"
     },
     "docker.io": {
       "mode": "tls-rf",
@@ -2171,72 +2171,72 @@
     "registry-1.docker.io": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1f18:2148:bc02:aef:642e:8826:7575"
+      "host": "2600:1f18:2148:bc01:372:34c:ff1:8bac"
     },
     "index.docker.io": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:1f18:2148:bc02:e12c:805d:1f6a:1d2a"
+      "host": "2600:1f18:2148:bc02:c79e:f00d:d242:fc2a"
     },
     "auth.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "www.gogalaxy.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "remote-config.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "insights-collector.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "gameplay.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "gamesdb.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "external-accounts.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "www.gog.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2a04:4e42:79::497"
+      "host": "2a04:4e42:87::497"
     },
     "static3.cdn.Ubi.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.222.197.101"
+      "host": "23.48.177.251"
     },
     "static2.cdn.Ubi.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "23.48.9.203"
+      "host": "23.48.190.149"
     },
     "a.pixiv.org": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.182"
+      "host": "210.140.139.184"
     },
     "accounts.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "ads.pixiv.net": {
       "mode": "tls-rf",
@@ -2251,7 +2251,7 @@
     "api.booth.pm": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.37.180"
+      "host": "172.64.150.76"
     },
     "api.fanbox.cc": {
       "mode": "tls-rf",
@@ -2266,7 +2266,7 @@
     "asset.booth.pm": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.37.180"
+      "host": "172.64.150.76"
     },
     "b.pixiv.net": {
       "mode": "tls-rf",
@@ -2284,17 +2284,17 @@
     "booth.pm": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.37.180"
+      "host": "172.64.150.76"
     },
     "booth.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.137"
+      "host": "210.140.139.129"
     },
     "bungei.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.158"
     },
     "chat.pixiv.net": {
       "mode": "tls-rf",
@@ -2304,17 +2304,17 @@
     "chatstory.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "cheek.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.158"
     },
     "click.info.fanbox.cc": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "13.110.199.85"
+      "host": "172.64.146.116"
     },
     "click.info.pixiv.net": {
       "mode": "tls-rf",
@@ -2324,7 +2324,7 @@
     "cloud.info.fanbox.cc": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "13.110.195.122"
+      "host": "104.18.41.140"
     },
     "cloud.info.pixiv.net": {
       "mode": "tls-rf",
@@ -2364,7 +2364,7 @@
     "d.pixiv.org": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.182"
+      "host": "210.140.139.183"
     },
     "dev-console.pixiv.net": {
       "mode": "tls-rf",
@@ -2379,7 +2379,7 @@
     "dic.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "embed.pixiv.net": {
       "mode": "tls-rf",
@@ -2389,12 +2389,12 @@
     "en.dic.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.152"
     },
     "engineering.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.239"
+      "host": "172.64.145.17"
     },
     "errortrace.dev": {
       "mode": "tls-rf",
@@ -2404,12 +2404,12 @@
     "factory.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.239"
+      "host": "172.64.145.17"
     },
     "fanbox.cc": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.41.140"
+      "host": "172.64.146.116"
     },
     "fanbox.pixiv.net": {
       "mode": "tls-rf",
@@ -2419,22 +2419,22 @@
     "feed.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.152"
     },
     "gangan.pr-pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3035::ac43:a632"
+      "host": "2606:4700:3034::6815:51f6"
     },
     "gangan.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.161"
     },
     "genepixiv.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.152"
     },
     "goods.pixiv.net": {
       "mode": "tls-rf",
@@ -2443,12 +2443,12 @@
     "help.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.155"
     },
     "hub.vroid.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.148.173"
+      "host": "104.18.39.83"
     },
     "hug.pr.pixiv.net": {
       "mode": "tls-rf",
@@ -2458,17 +2458,17 @@
     "i-f.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.129"
+      "host": "210.140.139.130"
     },
     "i-ogp.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.137"
+      "host": "210.140.139.131"
     },
     "i.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.130"
+      "host": "210.140.139.129"
     },
     "i1.pixiv.net": {
       "mode": "tls-rf",
@@ -2488,13 +2488,13 @@
     },
     "image.info.fanbox.cc": {
       "mode": "tls-rf",
-      "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:28bf:ee00:3:cf9f:b2c0:93a1"
+      "dns_mode": "prefer_ipv4",
+      "host": "172.64.146.116"
     },
     "image.info.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2600:9000:28bf:f400:3:cf9f:b2c0:93a1"
+      "host": "2600:9000:2001:cc00:3:cf9f:b2c0:93a1"
     },
     "imageflux.sakura.ad.jp": {
       "mode": "tls-rf",
@@ -2504,17 +2504,17 @@
     "img-novel.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.131"
+      "host": "210.140.139.135"
     },
     "img-sketch.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.152"
     },
     "img-sketch.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.138"
+      "host": "210.140.139.134"
     },
     "img01.pixiv.net": {
       "mode": "tls-rf",
@@ -2544,12 +2544,12 @@
     "imp.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "inside.pixiv.blog": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "18.67.51.106"
+      "host": "54.230.62.84"
     },
     "inside.pixiv.net": {
       "mode": "tls-rf",
@@ -2567,27 +2567,27 @@
     "kurofune.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.158"
     },
     "looker.ads.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "35.79.247.246"
+      "host": "3.114.67.247"
     },
     "lovexxxboys.pr-pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3035::ac43:a632"
+      "host": "2606:4700:3034::6815:51f6"
     },
     "m.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.155"
     },
     "manga.pixiv-app.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "market.pixiv.net": {
       "mode": "tls-rf",
@@ -2600,7 +2600,7 @@
     "mint.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.158"
     },
     "ml.pixiv.co.jp": {
       "mode": "tls-rf",
@@ -2615,7 +2615,7 @@
     "novel.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.154"
+      "host": "210.140.139.151"
     },
     "ns1.pixiv.net": {
       "mode": "tls-rf",
@@ -2630,7 +2630,7 @@
     "oauth.secure.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.239"
+      "host": "172.64.145.17"
     },
     "p2.pixiv.net": {
       "mode": "tls-rf",
@@ -2640,7 +2640,7 @@
     "palcy.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "3.170.221.76"
+      "host": "3.170.221.7"
     },
     "palcy.pximg.net": {
       "mode": "tls-rf",
@@ -2655,17 +2655,17 @@
     "pastela.app": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.85.128.75"
+      "host": "52.85.128.90"
     },
     "pay.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "payment.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.239"
+      "host": "172.64.145.17"
     },
     "pedia.pixiv.net": {
       "mode": "tls-rf",
@@ -2680,7 +2680,7 @@
     "pixiv-essay.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.161"
     },
     "pixiv-waengallery.com": {
       "mode": "tls-rf",
@@ -2695,22 +2695,22 @@
     "pixiv.me": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.161"
     },
     "pixiv.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.130"
+      "host": "210.140.139.136"
     },
     "pixivision.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.76"
+      "host": "104.18.42.180"
     },
     "pixivpay.pixiv.net": {
       "mode": "tls-rf",
@@ -2725,12 +2725,12 @@
     "policies.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.239"
+      "host": "172.64.145.17"
     },
     "pool.pr.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "print.fanbox.cc": {
       "mode": "tls-rf",
@@ -2740,12 +2740,12 @@
     "public-api.secure.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.152"
     },
     "public-img-comic.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.132"
+      "host": "210.140.139.134"
     },
     "public.pixiv.co.jp": {
       "mode": "tls-rf",
@@ -2754,22 +2754,22 @@
     "recruit.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.161"
     },
     "s.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.132"
+      "host": "210.140.139.134"
     },
     "s2.booth.pm": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.164"
+      "host": "210.140.139.170"
     },
     "sensei.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "sketch.pixiv.net": {
       "mode": "tls-rf",
@@ -2779,17 +2779,17 @@
     "source.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "spotlight.pics": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.155"
     },
     "ssl.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.157"
+      "host": "210.140.139.151"
     },
     "studio.vroid.com": {
       "mode": "tls-rf",
@@ -2799,22 +2799,22 @@
     "tc-i.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.129"
+      "host": "210.140.139.133"
     },
     "times.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.145.17"
+      "host": "104.18.42.239"
     },
     "touch.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.161"
     },
     "view.info.fanbox.cc": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "13.110.203.80"
+      "host": "172.64.146.116"
     },
     "view.info.pixiv.net": {
       "mode": "tls-rf",
@@ -2824,12 +2824,12 @@
     "visions.pr-pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "52.85.128.115"
+      "host": "52.85.128.123"
     },
     "vroid-hub.pximg.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.136"
+      "host": "210.140.139.133"
     },
     "vroid.com": {
       "mode": "tls-rf",
@@ -2839,7 +2839,7 @@
     "vroid.pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.152"
     },
     "www.ads-pixiv.net": {
       "mode": "tls-rf",
@@ -2849,22 +2849,22 @@
     "www.fanbox.cc": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.146.116"
+      "host": "104.18.41.140"
     },
     "www.pixiv.co.jp": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "18.67.51.56"
+      "host": "54.230.62.52"
     },
     "www.pixiv.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.155"
+      "host": "210.140.139.158"
     },
     "www.pixiv.help": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "216.198.54.11"
+      "host": "216.198.53.11"
     },
     "www.pixiv.me": {
       "mode": "tls-rf",
@@ -2879,27 +2879,27 @@
     "www.pixivision.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "104.18.42.180"
+      "host": "172.64.145.76"
     },
     "www.pr-pixiv.net": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv6",
-      "host": "2606:4700:3034::6815:51f6"
+      "host": "2606:4700:3035::ac43:a632"
     },
     "www.spotlight.pics": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.158"
+      "host": "210.140.139.155"
     },
     "www.vroid.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "172.64.148.173"
+      "host": "104.18.39.83"
     },
     "zh.pixiv.com": {
       "mode": "tls-rf",
       "dns_mode": "prefer_ipv4",
-      "host": "210.140.139.161"
+      "host": "210.140.139.155"
     }
   }
 }
